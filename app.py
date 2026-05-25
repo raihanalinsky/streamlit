@@ -47,7 +47,7 @@ class KategoriNode:
 # PROGRAM UTAMA (INTERAKTIF)
 # ==========================================
 
-st.set_page_config(page_titles="Struktur Kategori", page_icon=" + ")
+st.set_page_config(page_title="Struktur Kategori", page_icon=" + ")
 
 st.title(" Pembuat Struktur Kategori")
 st.write("Aplikasi Interaktif untuk mensimulasikan struktur data Tree")
